@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://br.linkedin.com/in/lucas-barreto-dev"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
-  <img src="assets/badges/oportunidades.svg" alt="Aberto a oportunidades" />
 </p>
 
 ## Sobre
