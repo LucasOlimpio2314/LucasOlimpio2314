@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://br.linkedin.com/in/lucas-barreto-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Aberto_a_oportunidades-2EA44F?style=for-the-badge" />
+  <a href="https://br.linkedin.com/in/lucas-barreto-dev"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <img src="assets/badges/oportunidades.svg" alt="Aberto a oportunidades" />
 </p>
 
 ## Sobre
@@ -35,16 +35,16 @@ Instalação desassistida do Ubuntu Server com cloud-init/autoinstall: SSH só p
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Java-24292F?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-24292F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-24292F?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-24292F?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-24292F?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-24292F?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-24292F?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="assets/badges/java.svg" alt="Java" />
+  <img src="assets/badges/spring-boot.svg" alt="Spring Boot" />
+  <img src="assets/badges/csharp.svg" alt="C#" />
+  <img src="assets/badges/dotnet.svg" alt=".NET" />
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="assets/badges/sql-server.svg" alt="SQL Server" />
+  <img src="assets/badges/docker.svg" alt="Docker" />
+  <img src="assets/badges/linux.svg" alt="Linux" />
+  <img src="assets/badges/azure.svg" alt="Azure" />
+  <img src="assets/badges/github-actions.svg" alt="GitHub Actions" />
 </p>
 
 <details>
