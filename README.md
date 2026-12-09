@@ -21,7 +21,7 @@ Como também administro o ambiente onde as aplicações rodam (IIS, Windows Serv
 ## No trabalho · Cassini Tecnologia
 
 - **APIs REST em .NET** hospedadas em IIS para integração automatizada entre sistemas corporativos: autenticação, sincronismo e troca de documentos.
-- **Tuning de SQL Server** em ambiente de grande porte: leitura de planos de execução, reescrita de stored procedures e ajuste de índices. Exemplo: consulta que travava uma tela caiu de **mais de 2 minutos para cerca de 1 segundo**.
+- **Stored procedures, funções e consultas** em SQL Server e PostgreSQL, e otimização das que ficam lentas: leitura de planos de execução, reescrita de consultas e ajuste de índices.
 - Desenho de uma **base de leitura dedicada a relatórios**, separando a carga analítica da transacional e eliminando contenção nas consultas operacionais.
 - Infraestrutura das aplicações: IIS, Windows Server, Samba AD em Ubuntu e WireGuard, com monitoramento de volume, latência e taxa de erro pelos logs de acesso.
 
@@ -74,7 +74,7 @@ I'm a back-end developer focused on **C#/.NET REST APIs, enterprise systems inte
 
 **At work (Cassini Tecnologia)**
 - .NET REST APIs on IIS integrating enterprise systems (authentication, sync, document exchange).
-- SQL Server tuning: execution plans, stored procedure rewrites, indexing — e.g. a query that froze a screen went from 2+ minutes to about 1 second.
+- Stored procedures, functions and queries on SQL Server and PostgreSQL, and tuning the slow ones: execution plans, query rewrites and indexing.
 - Designed a dedicated read database for reporting, separating analytical from transactional load.
 
 **Featured projects**
