@@ -18,12 +18,12 @@ Desenvolvedor back-end em **C#/.NET**, com foco em **APIs REST, integração ent
 
 Como também administro o ambiente onde as aplicações rodam (IIS, Windows Server e Linux), consigo diagnosticar se o gargalo está no código, na consulta ou no servidor. Participo dos processos de **ISO/IEC 27001** e **LGPD**, então controle de acesso, rastreabilidade e retenção de logs entram no desenho da aplicação, não depois.
 
-## No trabalho · Cassini Tecnologia
+## No trabalho
 
 - **APIs REST em .NET** hospedadas em IIS para integração automatizada entre sistemas corporativos: autenticação, sincronismo e troca de documentos.
 - **Stored procedures, funções e consultas** em SQL Server e PostgreSQL, e otimização das que ficam lentas: leitura de planos de execução, reescrita de consultas e ajuste de índices.
-- Desenho de uma **base de leitura dedicada a relatórios**, separando a carga analítica da transacional e eliminando contenção nas consultas operacionais.
-- Infraestrutura das aplicações: IIS, Windows Server, Samba AD em Ubuntu e WireGuard, com monitoramento de volume, latência e taxa de erro pelos logs de acesso.
+- **Arquitetura de banco para relatórios**, separando a carga analítica da transacional para que as consultas do dia a dia não fiquem travadas.
+- Infraestrutura onde as aplicações rodam: IIS, Windows Server e Linux, com monitoramento de volume, latência e taxa de erro pelos logs de acesso.
 
 ## Projetos em destaque
 
@@ -72,10 +72,10 @@ Portfolio: [lucasolimpio2314.github.io](https://lucasolimpio2314.github.io/?lang
 
 I'm a back-end developer focused on **C#/.NET REST APIs, enterprise systems integration and SQL Server performance**. Because I also run the environment my applications live in (IIS, Windows Server, Linux), I can tell whether a bottleneck is in the code, the query or the server. I take part in ISO/IEC 27001 and LGPD compliance, so access control, traceability and log retention are part of the design from day one.
 
-**At work (Cassini Tecnologia)**
+**At work**
 - .NET REST APIs on IIS integrating enterprise systems (authentication, sync, document exchange).
 - Stored procedures, functions and queries on SQL Server and PostgreSQL, and tuning the slow ones: execution plans, query rewrites and indexing.
-- Designed a dedicated read database for reporting, separating analytical from transactional load.
+- Database architecture for reporting, separating analytical from transactional load.
 
 **Featured projects**
 - **[Stationery Store Manager](https://github.com/LucasOlimpio2314/papelaria-gerenciador)** — desktop sales & inventory system. C#, .NET 8, WinForms, MySQL, xUnit. PBKDF2 password hashing, audit log, CI.
