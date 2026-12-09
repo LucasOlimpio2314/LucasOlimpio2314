@@ -7,7 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://br.linkedin.com/in/lucas-barreto-dev"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://lucasolimpio2314.github.io"><img src="assets/badges/portfolio.svg" alt="Portfólio" /></a>
+  <a href="https://br.linkedin.com/in/lucas-barreto-dev"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a><br>
+  <sub>🔗 <a href="https://lucasolimpio2314.github.io">lucasolimpio2314.github.io</a></sub>
 </p>
 
 ## Sobre
@@ -65,6 +67,8 @@ Instalação desassistida do Ubuntu Server com cloud-init/autoinstall: SSH só p
 <br>
 
 **Back-end Developer · .NET · C# · SQL Server · REST APIs** — Database performance, systems integration, ISO 27001 & LGPD (Brazil's GDPR). São Paulo, Brazil.
+
+Portfolio: [lucasolimpio2314.github.io](https://lucasolimpio2314.github.io/?lang=en)
 
 I'm a back-end developer focused on **C#/.NET REST APIs, enterprise systems integration and SQL Server performance**. Because I also run the environment my applications live in (IIS, Windows Server, Linux), I can tell whether a bottleneck is in the code, the query or the server. I take part in ISO/IEC 27001 and LGPD compliance, so access control, traceability and log retention are part of the design from day one.
 
